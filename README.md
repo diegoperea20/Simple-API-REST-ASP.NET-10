@@ -72,7 +72,7 @@ dotnet new web -n <nameproject>
  dotnet build
 ```
 
-search packages or libraries in (nuget)[https://www.nuget.org/]
+search packages or libraries in [nuget](https://www.nuget.org/)
 
 create migration
 
