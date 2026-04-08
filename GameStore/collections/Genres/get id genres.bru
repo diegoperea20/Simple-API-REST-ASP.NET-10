@@ -1,0 +1,16 @@
+meta {
+  name: get id genres
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:5187/genres/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

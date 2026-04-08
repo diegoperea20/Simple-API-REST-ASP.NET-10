@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GameStore.UnitTests/GameStore.UnitTests.csproj" />
+  <Project Path="GameStore/GameStore.csproj" />
+</Solution>

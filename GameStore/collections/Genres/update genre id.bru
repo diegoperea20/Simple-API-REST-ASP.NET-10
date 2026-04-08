@@ -1,0 +1,25 @@
+meta {
+  name: update genre id
+  type: http
+  seq: 2
+}
+
+put {
+  url: http://localhost:5187/genres/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"modificationName kirby",
+    "genreId":1,
+    "price":39.99,
+    "releaseDate":"2021-10-20"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

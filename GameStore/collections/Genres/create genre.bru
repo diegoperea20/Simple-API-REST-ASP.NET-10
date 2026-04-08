@@ -1,0 +1,22 @@
+meta {
+  name: create genre
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:5187/genres
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"Romance"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
